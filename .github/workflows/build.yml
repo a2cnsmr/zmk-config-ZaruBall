@@ -3,10 +3,16 @@ on:
     paths-ignore:
       - "**/*.md"
       - "img/**"
+      - "keymap-drawer/**"
+      - "keymap_drawer.config.yaml"
+      - ".github/workflows/draw.yml"
   pull_request:
     paths-ignore:
       - "**/*.md"
       - "img/**"
+      - "keymap-drawer/**"
+      - "keymap_drawer.config.yaml"
+      - ".github/workflows/draw.yml"
   workflow_dispatch:
 
 jobs:

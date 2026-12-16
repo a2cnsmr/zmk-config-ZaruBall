@@ -58,8 +58,18 @@ ZMK Studio起動後、 &studio_unlock　を配置したキーを押下するこ�
 
 # 現在のキーマップ
 
+![キーマップ](keymap-drawer/ZaruBall.svg)
+
+`config/ZaruBall.keymap` を変更して push すると、GitHub Actions（`.github/workflows/draw.yml`）が [keymap-drawer](https://github.com/caksoylar/keymap-drawer) で `keymap-drawer/ZaruBall.svg` を再生成してコミットします。
+キーの表示名は `keymap_drawer.config.yaml` で変更できます。
+
+<details>
+<summary>旧スクリーンショット（手動更新）</summary>
+
 1. [ベースレイヤー](img/layer_0.png)
 1. [マウスレイヤー](img/layer_1.png)
 1. [Lowerレイヤー](img/layer_2.png)
 1. [Riseレイヤー](img/layer_3.png)
 1. [Adjustレイヤー](img/layer_4.png)
+
+</details>
